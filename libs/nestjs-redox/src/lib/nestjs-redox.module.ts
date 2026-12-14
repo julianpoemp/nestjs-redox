@@ -8,11 +8,11 @@ import { NextFunction, Response } from 'express';
 import expressAuth from 'express-basic-auth';
 import { FastifyInstance, FastifyReply, FastifyRequest } from 'fastify';
 import { existsSync, readFileSync } from 'fs';
-import * as handlebars from 'handlebars';
+import handlebars from 'handlebars';
 import { join, resolve } from 'path';
-import { DEFAULT_REDOC_VERSION, NestJSRedoxOptions, RedocOptions } from './types';
-import { getGlobalPrefix, normalizeRelPath, validateGlobalPrefix, validatePath } from './util';
-import { REDOC_HANDLEBAR } from './views/index.hbs';
+import { DEFAULT_REDOC_VERSION, NestJSRedoxOptions, RedocOptions } from './types.js';
+import { getGlobalPrefix, normalizeRelPath, validateGlobalPrefix, validatePath } from './util.js';
+import { REDOC_HANDLEBAR } from './views/index.hbs.js';
 
 const REDOC_CDN_URL = 'https://cdn.redoc.ly';
 

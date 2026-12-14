@@ -1,14 +1,17 @@
 import { Module } from '@nestjs/common';
 
 import { ServeStaticModule } from '@nestjs/serve-static';
-import { join } from 'path';
-import { AppController } from './app.controller';
-import { AppService } from './app.service';
+import { dirname, join } from 'path';
+import { fileURLToPath } from 'url';
+import { AppController } from './app.controller.js';
+import { AppService } from './app.service.js';
+
+const currentDir = dirname(fileURLToPath(import.meta.url));
 
 @Module({
   imports: [
     ServeStaticModule.forRoot({
-      rootPath: join(__dirname, 'assets'),
+      rootPath: join(currentDir, 'assets'),
       serveRoot: '/api/assets',
     }),
   ],

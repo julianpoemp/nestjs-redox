@@ -1,2 +1,2 @@
-export * from './nestjs-redox.module';
-export * from './types';
+export * from './nestjs-redox.module.js';
+export * from './types.js';

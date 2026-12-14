@@ -10,7 +10,7 @@ import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 
 import { NestjsRedoxModule, NestJSRedoxOptions, RedocOptions } from 'nestjs-redox';
 
-import { AppModule } from './app/app.module';
+import { AppModule } from './app/app.module.js';
 
 async function bootstrap() {
   const app = await NestFactory.create<NestFastifyApplication>(AppModule, new FastifyAdapter());

@@ -5,12 +5,7 @@
   "implicitDependencies": ["demo-fastify"],
   "targets": {
     "e2e": {
-      "executor": "@nx/jest:jest",
-      "outputs": ["{workspaceRoot}/coverage/{e2eProjectRoot}"],
-      "options": {
-        "jestConfig": "apps/demo-fastify-e2e/jest.config.ts",
-        "passWithNoTests": true
-      }
+      "outputs": ["{workspaceRoot}/coverage/demo-fastify-e2e"]
     }
   }
 }

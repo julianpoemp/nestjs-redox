@@ -30,9 +30,25 @@ Using the "standalone" option respects the user's privacy and allows to serve th
 <th></th>
 </tr>
 </thead>
-<tbody><tr>
+<tbody>
+<tr>
 <td>
   <a href="https://www.npmjs.com/package/nestjs-redox"><img alt="npm" src="https://img.shields.io/npm/v/nestjs-redox/latest"></a>
+</td>
+<td>
+  v12
+</td>
+<td>
+v3
+</td>
+<td>
+ESM
+</td>
+<td><a href="https://github.com/julianpoemp/nestjs-redox">More information</a></td>
+</tr>
+<tr>
+<td>
+  <a href="https://www.npmjs.com/package/nestjs-redox/v/3x"><img alt="npm" src="https://www.npmjs.com/package/nestjs-redox/v/3x"></a>
 </td>
 <td>
   v11, v12
@@ -43,7 +59,7 @@ v3
 <td>
 CommonJS
 </td>
-<td><a href="https://github.com/julianpoemp/nestjs-redox/tree/v3.x/">More information</a></td>
+<td><a href="https://github.com/julianpoemp/nestjs-redox/tree/v2.x/">More information</a></td>
 </tr>
 <tr>
 <td>
@@ -228,13 +244,14 @@ async function bootstrap() {
 
   NestjsRedoxModule.setup('reference', app, document, redoxOptions, redocOptions);
 
-  //... 
+  //...
 
   await app.listen(port);
 }
 
 bootstrap();
 ```
+
 <br/>
 ⭐️ **If you like this package give it a star ;)** ⭐️
 
