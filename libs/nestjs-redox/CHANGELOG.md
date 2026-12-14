@@ -2,6 +2,12 @@
 
 This file was generated using [@jscutlery/semver](https://github.com/jscutlery/semver).
 
+# [3.1.0](https://github.com/julianpoemp/nestjs-redox/compare/nestjs-redox-3.0.0...nestjs-redox-3.1.0) (2026-12-14)
+
+### Features
+
+* **nestjs-redox:** support for NestJS 12 ([ba19d5c](https://github.com/julianpoemp/nestjs-redox/commit/ba19d5cd9a09df65a0750eef573a1971343b9d8d))
+
 # [3.0.0](https://github.com/julianpoemp/nestjs-redox/compare/nestjs-redox-2.4.0...nestjs-redox-3.0.0) (2026-11-03)
 
 ### Features
