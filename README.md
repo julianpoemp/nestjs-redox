@@ -1,12 +1,12 @@
 <h1 style="text-align: center;" align="center">NestJS-Redox v3.x <a href="https://www.npmjs.com/package/nestjs-redox?activeTab=readme"><img alt="NPM Version" src="https://img.shields.io/npm/v/nestjs-redox"></a></h1>
 
-<p style="text-align: center;" align="center">This <a href="https://docs.nestjs.com/">NestJS</a> module enables to auto-generate beautiful API docs using <a href="https://www.openapis.org/">Swagger</a> and <a href="https://github.com/Redocly/redoc/tree/main">Redoc</a>. It supports NestJS 11, ExpressJS and Fastify.</p>
+<p style="text-align: center;" align="center">This <a href="https://docs.nestjs.com/">NestJS</a> module enables to auto-generate beautiful API docs using <a href="https://www.openapis.org/">Swagger</a> and <a href="https://github.com/Redocly/redoc/tree/main">Redoc</a>. It supports NestJS 11 &amp; 12, ExpressJS and Fastify.</p>
 
 <img src="https://github.com/Redocly/redoc/raw/main/images/redoc-layouts.gif" />
 
 ## Features
 
-- NestJS 11 support
+- NestJS 11 & 12 support
 - ExpressJS and Fastify support
 - Redoc v3 support with modern interface
 - Multi-user auth basic support
@@ -26,6 +26,7 @@ Using the "standalone" option respects the user's privacy and allows to serve th
 <th>nestjs-redox</th>
 <th>NestJS</th>
 <th>Redoc</th>
+<th>Module</th>
 <th></th>
 </tr>
 </thead>
@@ -34,10 +35,13 @@ Using the "standalone" option respects the user's privacy and allows to serve th
   <a href="https://www.npmjs.com/package/nestjs-redox"><img alt="npm" src="https://img.shields.io/npm/v/nestjs-redox/latest"></a>
 </td>
 <td>
-  v11
+  v11, v12
 </td>
 <td>
 v3
+</td>
+<td>
+CommonJS
 </td>
 <td><a href="https://github.com/julianpoemp/nestjs-redox">More information</a></td>
 </tr>
@@ -51,6 +55,9 @@ v3
 <td>
 v2
 </td>
+<td>
+CommonJS
+</td>
 <td><a href="https://github.com/julianpoemp/nestjs-redox/tree/v2.x/">More information</a></td>
 </tr>
 <tr>
@@ -62,6 +69,9 @@ v2
 </td>
 <td>
 v2
+</td>
+<td>
+CommonJS
 </td>
 <td><a href="https://github.com/julianpoemp/nestjs-redox/blob/v1.x/README.md">More information</a></td>
 </tr>
