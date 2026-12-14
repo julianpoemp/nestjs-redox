@@ -48,7 +48,7 @@ ESM
 </tr>
 <tr>
 <td>
-  <a href="https://www.npmjs.com/package/nestjs-redox/v/3x"><img alt="npm" src="https://www.npmjs.com/package/nestjs-redox/v/3x"></a>
+  <a href="https://www.npmjs.com/package/nestjs-redox/v/3x"><img alt="npm" src="https://img.shields.io/npm/v/nestjs-redox/3x"></a>
 </td>
 <td>
   v11, v12
@@ -59,7 +59,7 @@ v3
 <td>
 CommonJS
 </td>
-<td><a href="https://github.com/julianpoemp/nestjs-redox/tree/v2.x/">More information</a></td>
+<td><a href="https://github.com/julianpoemp/nestjs-redox/tree/v3.x/">More information</a></td>
 </tr>
 <tr>
 <td>

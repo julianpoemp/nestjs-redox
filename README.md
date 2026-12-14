@@ -59,7 +59,7 @@ v3
 <td>
 CommonJS
 </td>
-<td><a href="https://github.com/julianpoemp/nestjs-redox/tree/v2.x/">More information</a></td>
+<td><a href="https://github.com/julianpoemp/nestjs-redox/tree/v3.x/">More information</a></td>
 </tr>
 <tr>
 <td>
