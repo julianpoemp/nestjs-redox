@@ -95,7 +95,9 @@
     "find-my-way": "^9.9.0",
     "@jscutlery/semver": {
       "@nx/devkit": "$@nx/devkit"
-    }
+    },
+    "handlebars": "$handlebars",
+    "websocket-driver": ">0.8.2"
   },
   "nx": {
     "includedScripts": []
